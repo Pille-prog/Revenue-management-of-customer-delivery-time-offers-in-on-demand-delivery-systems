@@ -1,0 +1,19 @@
+% Standalone wrapper to compile and preview section6.tex.
+% Compile from this folder:  pdflatex main_preview.tex
+\documentclass[11pt]{article}
+
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{amsmath}
+\usepackage[round]{natbib}
+
+% Minimal citation stub so \citet resolves in the preview; in the real
+% manuscript the entry lives in the main .bib file.
+\renewcommand{\citet}[1]{Mendieta and Klapp (2024)}
+
+\begin{document}
+
+\input{section6.tex}
+
+\end{document}

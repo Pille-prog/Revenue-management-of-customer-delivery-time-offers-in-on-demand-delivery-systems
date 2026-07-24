@@ -1,0 +1,19 @@
+# Entornos y herramientas locales
+.venv/
+.idea/
+.claude/
+.DS_Store
+.aider*
+
+# Python
+__pycache__/
+*.pyc
+
+# Datos pesados: archivos Excel de resultados (110 summary.xlsx + KPIs por episodio)
+# Se regeneran con el pipeline del clúster o se comparten aparte.
+*.xlsx
+*.xls
+
+# Respaldo local del historial git que tenía DSTW-data-analysis-main antes de
+# unificar todo en este repo
+DSTW-data-analysis-main/.git-backup/

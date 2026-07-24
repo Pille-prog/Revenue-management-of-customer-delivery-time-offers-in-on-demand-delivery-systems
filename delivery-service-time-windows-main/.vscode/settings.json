@@ -1,0 +1,23 @@
+{
+    "files.exclude": {
+        "**/__pycache__": true,
+        "realizations": true,
+        "Pipfile": true,
+        "Pipfile.lock": true,
+        "venv": true,
+        ".pytest_cache": true
+    },
+    "search.exclude": {
+        "**/__pycache__": true,
+        "realizations": true,
+        "Pipfile": true,
+        "Pipfile.lock": true,
+        "venv": true,
+        ".pytest_cache": true
+    },
+    "python.testing.pytestArgs": [
+        "tests"
+    ],
+    "python.testing.unittestEnabled": false,
+    "python.testing.pytestEnabled": true
+}

@@ -1,0 +1,14 @@
+{
+    "files.exclude": {
+        "**/__pycache__": true,
+        "experiments": true,
+        "parameters": true,
+        "realizations": true
+    },
+    "search.exclude": {
+        "**/__pycache__": true,
+        "experiments": true,
+        "parameters": true,
+        "realizations": true
+    }
+}

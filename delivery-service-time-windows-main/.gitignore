@@ -1,0 +1,11 @@
+__pycache__/
+.ipynb_checkpoints
+/realizations
+main.py
+params.py
+venv
+docs.txt
+main_files
+Pipfile
+Pipfile.lock
+job_parameters
